@@ -90,6 +90,7 @@ $brandIconUrl  = rtrim(G5_URL, '/') . '/img/grobio/favicon.svg?v=' . ($brandIcon
 <title><?php echo htmlspecialchars($brandPage[0], ENT_QUOTES, 'UTF-8'); ?></title>
 
 <meta name="naver-site-verification" content="60cef302f92d4d6100019aea5e2766764e8afd2a">
+<meta name="robots" content="noindex, nofollow">
 
 <meta name="description" content="<?php echo htmlspecialchars($brandPage[1], ENT_QUOTES, 'UTF-8'); ?>">
 <meta name="keywords" content="그로바이오, GROBio, 위고, WIGO, 두피케어, 헤어케어, 스킨케어, 바이오 앰플, 마이크로니들, 뷰티기기, 제휴제품, 광역총판, 대리점">
