@@ -115,6 +115,7 @@ if($is_admin){
 }
 ?>
 <meta name="naver-site-verification" content="580a165978a18aaefcf133b99973ad01e2df2f93" />
+<meta name="robots" content="noindex, nofollow">
 </head>
 <body<?php echo isset($g5['body_script']) ? $g5['body_script'] : ''; ?>>
 <?php

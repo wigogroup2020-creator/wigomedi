@@ -4,6 +4,7 @@
     <head>
         <meta http-equiv="content-type" content="text/html; charset=UTF-8">
 		<meta charset="UTF-8">
+		<meta name="robots" content="noindex, nofollow">
         <title><?php echo $config['cf_title'];?></title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta content="<?php echo $config['cf_title'];?>" name="description" />
