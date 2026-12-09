@@ -16,6 +16,12 @@
 #header.dark .gw-x{color:#fff}
 @media(max-width:812px){#header .brand-logo{height:26px}#header .head h1{max-width:calc(100% - 120px)}}
 .brand-footer-wordmark img{width:auto;height:36px;object-fit:contain}
+/* 위고메디 텍스트 로고 (GROBio × WIGO 로고 이미지 대체) */
+.gw-wm{display:block;font:800 30px/1 'Pretendard',sans-serif;letter-spacing:-.04em;color:var(--gw-n);white-space:nowrap}
+#header.dark:not(.on) .gw-wm,.brand-footer-wordmark .gw-wm{color:#fff}
+.gwm-logo .gw-wm{font-size:24px}
+@media(max-width:812px){#header .gw-wm{font-size:24px}}
+.gw-lg.one{grid-template-columns:1fr}
 .footer_main_area{background:var(--gw-n)}
 /* 제품 목록 페이지 */
 .gw-products h2{font-size:clamp(28px,4vw,52px);line-height:1.2;letter-spacing:-.055em;font-weight:800;margin:20px 0 14px}

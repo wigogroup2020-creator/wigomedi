@@ -64,7 +64,7 @@
   .ab .ab-lead{font-size:18px}
   .ab-in{padding:0 32px}
   .ab-sec{padding:76px 0}
-  .ab-two{grid-template-columns:1fr 1fr;gap:20px}
+  .ab-two{grid-template-columns:1fr 1fr;gap:20px}.ab-two.one{grid-template-columns:1fr}
   .ab-cards{grid-template-columns:repeat(3,1fr);gap:20px}
   .ab-rows>div{display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:baseline;padding:26px 28px}
   .ab-rows dd{margin:0}

@@ -6,59 +6,59 @@
 <?php
 $currentPage = basename($_SERVER['SCRIPT_NAME']);
 
-$siteName = 'GROBio × WIGO 그로바이오 · 위고';
+$siteName = '위고메디';
 
 $brandMeta = array(
     'm11.html' => array(
-        '기업소개 | 그로바이오 · 위고',
-        '그로바이오는 제품 개발 · 제조 · 품질과 브랜드 · 기술을, 위고는 판매 · 지역 유통 · 플랫폼 운영을 담당합니다. 두피 · 피부 케어와 뷰티기기를 중심으로 함께 사업을 추진합니다.'
+        '기업소개 | 위고메디',
+        '위고메디는 두피 · 피부 케어와 뷰티기기를 중심으로 제품 판매, 광역총판 등 지역 유통과 플랫폼 운영을 담당합니다.'
     ),
     'm12.html' => array(
-        '오시는 길 | 그로바이오 · 위고',
-        '그로바이오와 위고의 사업장 위치 및 방문 정보를 안내합니다. 방문 전 위치와 연락처를 확인해 주세요.'
+        '오시는 길 | 위고메디',
+        '위고 사무실 위치와 방문 정보를 안내합니다. 방문 전 위치와 연락처를 확인해 주세요.'
     ),
     'm13.html' => array(
-        '협력사 · 고객사 | 그로바이오 · 위고',
-        '그로바이오와 위고의 협력사 · 고객사를 소개합니다. 제품과 유통, 판매 및 플랫폼 분야의 협력 정보를 확인하세요.'
+        '협력사 · 고객사 | 위고메디',
+        '위고메디의 협력사 · 고객사를 소개합니다. 제품과 유통, 판매 및 플랫폼 분야의 협력 정보를 확인하세요.'
     ),
     'm21.html' => array(
-        '그로바이오 브랜드 · 제품 | GROBio × WIGO',
-        '그로바이오의 두피 · 헤어케어, 피부 · 스킨케어 및 앰플 브랜드와 제품을 소개합니다. 제품 정보와 구성, 사용 안내를 확인하세요.'
+        '제품소개 | 위고메디',
+        '위고메디의 두피 · 헤어케어, 피부 · 스킨케어 및 앰플 제품을 소개합니다. 제품 정보와 구성, 사용 안내를 확인하세요.'
     ),
     'm22.html' => array(
-        '위고 제휴제품 | GROBio × WIGO',
+        '위고 제휴제품 | 위고메디',
         '위고가 판매 · 유통하는 제휴제품을 소개합니다. ALLVIS 올비스를 비롯한 제품 정보와 도입 상담을 확인하세요.'
     ),
     'stores.html' => array(
-        '매장안내 | 그로바이오 · 위고',
+        '매장안내 | 위고메디',
         '등록된 매장의 위치와 사진, 방문 정보를 안내합니다. 취급 제품과 상담 가능 여부는 방문 전 해당 매장에 확인해 주세요.'
     ),
     'm41.html' => array(
-        '제품 · 총판 · 제휴 문의 | 그로바이오 · 위고',
+        '제품 · 총판 · 제휴 문의 | 위고메디',
         '제품 도입, 광역총판 · 대리점, 온라인 판매 및 제품 제휴를 상담합니다. 판매 · 유통 · 플랫폼 운영 담당 주식회사 위고에 문의해 주세요.'
     ),
     'm31.html' => array(
-        '공지사항 | 그로바이오 · 위고',
-        '그로바이오와 위고의 제품 · 브랜드 소식과 사업 및 운영 공지를 확인하세요.'
+        '공지사항 | 위고메디',
+        '위고메디의 제품 소식과 사업 및 운영 공지를 확인하세요.'
     ),
     'm32.html' => array(
-        '자료실 | 그로바이오 · 위고',
-        '그로바이오 제품과 위고 제휴제품의 소개 자료, 사용 안내 및 사업 관련 자료를 확인하세요.'
+        '자료실 | 위고메디',
+        '위고메디 제품과 제휴제품의 소개 자료, 사용 안내 및 사업 관련 자료를 확인하세요.'
     )
 );
 
 $brandPage = isset($brandMeta[$currentPage])
     ? $brandMeta[$currentPage]
     : array(
-        '그로바이오 · 위고 | 두피 · 피부 케어와 뷰티기기',
-        '그로바이오와 위고의 공동 홈페이지입니다. 두피 · 피부 케어와 뷰티기기를 중심으로 브랜드 · 제품, 제휴제품 및 광역총판 · 대리점 상담을 안내합니다.'
+        '위고메디 | 두피 · 피부 케어와 뷰티기기',
+        '위고메디 홈페이지입니다. 두피 · 피부 케어와 뷰티기기를 중심으로 제품, 제휴제품 및 광역총판 · 대리점 상담을 안내합니다.'
     );
 
 // 제품 상세: 제품명 · 설명을 제목과 설명에 사용합니다.
 if ($currentPage === 'm21_view.html' && !empty($product_subject)) {
     $brandPage = array(
-        $product_subject . ' | 그로바이오 · 위고',
-        !empty($product_info) ? strip_tags($product_info) : '그로바이오 · 위고 제품 정보를 확인하세요.'
+        $product_subject . ' | 위고메디',
+        !empty($product_info) ? strip_tags($product_info) : '위고메디 제품 정보를 확인하세요.'
     );
 }
 
@@ -80,8 +80,8 @@ if (strpos($currentPage, '_view.') !== false) {
     }
 }
 
-// 그로바이오 이미지가 서버에 있을 때만 출력합니다.
-$brandShareExists = is_file(G5_PATH . '/img/grobio/share.png');
+// 공유 썸네일(share.png)에 GROBio 로고가 있어 새 이미지가 준비될 때까지 출력하지 않습니다.
+$brandShareExists = false;
 $brandIconExists  = is_file(G5_PATH . '/img/grobio/favicon.svg');
 
 $brandShareUrl = rtrim(G5_URL, '/') . '/img/grobio/share.png?v=' . ($brandShareExists ? filemtime(G5_PATH . '/img/grobio/share.png') : '1');
@@ -93,7 +93,7 @@ $brandIconUrl  = rtrim(G5_URL, '/') . '/img/grobio/favicon.svg?v=' . ($brandIcon
 <meta name="robots" content="noindex, nofollow">
 
 <meta name="description" content="<?php echo htmlspecialchars($brandPage[1], ENT_QUOTES, 'UTF-8'); ?>">
-<meta name="keywords" content="그로바이오, GROBio, 위고, WIGO, 두피케어, 헤어케어, 스킨케어, 바이오 앰플, 마이크로니들, 뷰티기기, 제휴제품, 광역총판, 대리점">
+<meta name="keywords" content="위고메디, WIGOMEDI, 위고, WIGO, 두피케어, 헤어케어, 스킨케어, 바이오 앰플, 뷰티기기, 제휴제품, 광역총판, 대리점">
 <meta name="author" content="주식회사 위고">
 
 <link rel="canonical" href="<?php echo htmlspecialchars($brandUrl, ENT_QUOTES, 'UTF-8'); ?>">
@@ -113,9 +113,9 @@ $brandIconUrl  = rtrim(G5_URL, '/') . '/img/grobio/favicon.svg?v=' . ($brandIcon
 <meta property="og:image" content="<?php echo htmlspecialchars($brandShareUrl, ENT_QUOTES, 'UTF-8'); ?>">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="GROBio × WIGO 그로바이오 · 위고">
+<meta property="og:image:alt" content="위고메디">
 <meta name="twitter:image" content="<?php echo htmlspecialchars($brandShareUrl, ENT_QUOTES, 'UTF-8'); ?>">
-<meta name="twitter:image:alt" content="GROBio × WIGO 그로바이오 · 위고">
+<meta name="twitter:image:alt" content="위고메디">
 <?php } ?>
 
 <?php if ($brandIconExists) { ?>
@@ -142,20 +142,20 @@ $brandIconUrl  = rtrim(G5_URL, '/') . '/img/grobio/favicon.svg?v=' . ($brandIcon
     <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/brand-88lion.css">
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/grobio-wigo.css?v=22">
+    <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/grobio-wigo.css?v=23">
     <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/grobio-menu.css?v=4">
 	<?php if ($currentPage === 'index.php' || $currentPage === 'index.html') { ?>
-    <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/grobio-home.css?v=12">
+    <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/grobio-home.css?v=13">
 	<?php } ?>
 	<?php if ($currentPage === 'm11.html') { ?>
-    <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/grobio-about.css?v=4">
+    <link rel="stylesheet" href="<?php echo G5_URL; ?>/css/grobio-about.css?v=5">
 	<?php } ?>
 	<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
 <body>
         <header id="header">
 		<div class="head">
-			<h1><a class="brand-wordmark" href="/" aria-label="GROBio × WIGO 홈"><img class="brand-logo brand-logo-primary" src="<?php echo G5_URL; ?>/img/grobio/lockup.png" alt="GROBio × WIGO" width="236" height="38"><img class="brand-logo brand-logo-inverse" src="<?php echo G5_URL; ?>/img/grobio/lockup-white.png" alt="" aria-hidden="true" width="236" height="38"></a></h1>
+			<h1><a class="brand-wordmark" href="/" aria-label="위고메디 홈"><span class="gw-wm">위고메디</span></a></h1>
 			<div class="pcNav">
 				<ul>
 					<li><a href="<?php echo G5_URL;?>/pages/m11.html">ABOUT US</a>
@@ -167,7 +167,7 @@ $brandIconUrl  = rtrim(G5_URL, '/') . '/img/grobio/favicon.svg?v=' . ($brandIcon
 					</li>
 					<li><a href="<?php echo G5_URL;?>/pages/m21.html">PRODUCT</a>
 						<ul>
-							<li><a href="<?php echo G5_URL;?>/pages/m21.html">그로바이오</a></li>
+							<li><a href="<?php echo G5_URL;?>/pages/m21.html">위고메디</a></li>
 							<li><a href="<?php echo G5_URL;?>/pages/m22.html">제휴제품</a></li>
 						</ul>
 					</li>
@@ -209,7 +209,7 @@ $brandIconUrl  = rtrim(G5_URL, '/') . '/img/grobio/favicon.svg?v=' . ($brandIcon
 			<span id="gwm-ready" hidden></span>
 			<div class="gwm-panel">
 			<div class="gwm-top">
-				<a class="gwm-logo" href="/" aria-label="홈"><img src="<?php echo G5_URL; ?>/img/grobio/lockup.png" alt="GROBio × WIGO" width="236" height="38"></a>
+				<a class="gwm-logo" href="/" aria-label="홈"><span class="gw-wm">위고메디</span></a>
 				<button type="button" class="gwm-x" aria-label="메뉴 닫기"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
 			</div>
 			<div class="gwm-in">
