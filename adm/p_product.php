@@ -10,7 +10,7 @@ require_once './admin.head.php';
 ?>
 
 <div class="local_desc01 local_desc">
-	<p>홈페이지 PRODUCT 메뉴에는 분류가 <b>그로바이오</b>·<b>제휴제품</b>(기존 HIFU+LDM 포함)이고 사용여부가 '예'인 제품이 카드로 표시됩니다. 먼저 등록한 제품이 앞에 표시되며, 제품가격이 0이면 가격은 보이지 않습니다. 대표이미지가 없으면 이미지 없는 카드로 표시됩니다. 제휴제품 카드는 아직 '준비 중' 안내가 뜹니다.</p>
+	<p>홈페이지 PRODUCT 메뉴에는 분류가 <b>그로바이오</b>(홈페이지에는 위고메디로 표시)·<b>제휴제품</b>(기존 HIFU+LDM 포함)이고 사용여부가 '예'인 제품이 카드로 표시됩니다. 먼저 등록한 제품이 앞에 표시되며, 제품가격이 0이면 가격은 보이지 않습니다. 대표이미지가 없으면 이미지 없는 카드로 표시됩니다. 제휴제품 카드는 아직 '준비 중' 안내가 뜹니다.</p>
 </div>
 
 <form name="fproduct" id="fproduct" action="./p_product_update.php" onsubmit="return fproduct_submit(this);" method="post">

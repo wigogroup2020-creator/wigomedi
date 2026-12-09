@@ -20,7 +20,7 @@ function wigo_prod_e($value)
 function wigo_prod_groups()
 {
     return array(
-        'grobio'  => array('label' => '그로바이오', 'kinds' => array('그로바이오')),
+        'grobio'  => array('label' => '위고메디', 'kinds' => array('그로바이오')), // 화면 표시는 위고메디, DB 분류값은 그로바이오 유지
         'partner' => array('label' => '제휴제품',   'kinds' => array('제휴제품', 'HIFU+LDM')),
     );
 }

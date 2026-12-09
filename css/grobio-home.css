@@ -134,10 +134,10 @@ html.hm-anim .hm [data-rv].in,html.hm-anim .hm [data-rv-i].in{opacity:1;transfor
   .hm-hero-in{grid-template-columns:1.1fr .9fr;gap:56px}
   .hm-logo{width:320px}
   .hm-fig{width:min(100%,460px);justify-self:end}
-  .hm-trio{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+  .hm-trio{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
   .hm-trio li{padding:32px 0 0;border-bottom:0!important}
   .hm-about-in{grid-template-columns:1fr 1fr;gap:72px}
-  .hm-roles{grid-template-columns:1fr 1fr;gap:32px}
+  .hm-roles{grid-template-columns:1fr 1fr;gap:32px}.hm-roles.one{grid-template-columns:1fr}
   .hm-grid{gap:28px;margin:0 -40px;padding:2px 40px 8px;scroll-padding:0 40px}
   .hm-grid li{flex-basis:calc((100% - 56px - 80px)/3);max-width:none}
   .hm-paths{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px}
